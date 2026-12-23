@@ -1,0 +1,14 @@
+# 离职/交接打包产物（本地产物，不入库）
+_handover_20261223/
+_handover_20261223.zip
+_handover_20261223_*.zip
+
+# 自动化临时文件
+.workbuddy/tmp/
+whitebox/.tmp/
+__pycache__/
+*.pyc
+
+# 系统文件
+Thumbs.db
+.DS_Store
